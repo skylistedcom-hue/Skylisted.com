@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# When your web address is set, add: Sitemap: https://www.your-address.com/sitemap.xml
